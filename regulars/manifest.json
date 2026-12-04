@@ -1,11 +1,11 @@
 {
  "version": 1,
- "updated": 1795482204,
+ "updated": 1796361393,
  "max": 25,
  "atlas": {
-  "file": "atlas/4.png",
-  "slot": 4,
-  "sha": "029415c68692d2d1f4ce485514fe0c19b93076d1",
+  "file": "atlas/5.png",
+  "slot": 5,
+  "sha": "fb6c0ab432f7e86de192b4976f907fcba1106936",
   "w": 2040,
   "h": 1224,
   "columns": 5,
@@ -136,6 +136,18 @@
   }
  ],
  "supporters": [
+  {
+   "id": "grp_be1e7df7-8c6f-45e7-99f6-65013ae94508",
+   "name": "CENOBITES DEN",
+   "cell": 3,
+   "rect": [
+    1228,
+    4,
+    400,
+    400
+   ],
+   "logo": "9635437539032fd388e56a2e70a14abcb8221348"
+  },
   {
    "id": "grp_d4ea7d47-ed7d-4af1-9f8c-33d7b2d61f2e",
    "name": "FurZen",
