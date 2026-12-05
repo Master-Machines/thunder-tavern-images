@@ -1,11 +1,11 @@
 {
  "version": 1,
- "updated": 1796361393,
+ "updated": 1796508189,
  "max": 25,
  "atlas": {
-  "file": "atlas/5.png",
-  "slot": 5,
-  "sha": "fb6c0ab432f7e86de192b4976f907fcba1106936",
+  "file": "atlas/6.png",
+  "slot": 6,
+  "sha": "07790a82d6b897e1083b08aaf4c6ed3ac28fb9fc",
   "w": 2040,
   "h": 1224,
   "columns": 5,
@@ -183,6 +183,18 @@
     399
    ],
    "logo": "f9cc3e780e7e2aa75e6a5842d25d8e98b45ca40f"
+  },
+  {
+   "id": "grp_73713546-c776-4b3f-952d-6596b9216ec8",
+   "name": "Banana Gang",
+   "cell": 9,
+   "rect": [
+    1723,
+    499,
+    225,
+    225
+   ],
+   "logo": "25057c7ed5817b1b27d30f20c36652625e0d7624"
   },
   {
    "id": "grp_298e5a21-7e34-45fc-807c-64e51498488d",
