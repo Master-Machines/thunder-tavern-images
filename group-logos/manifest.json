@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": 1797047182,
+ "updated": 1797111649,
  "slots": 200,
  "edge": 400,
  "logos": {
@@ -142,7 +142,7 @@
   },
   "036": {
    "group": "grp_e05e76aa-296d-45dc-8356-bbaf042f2ea5",
-   "sha": "3bce2a841cf2775879e10f9a2cf07a79c4baca94"
+   "sha": "216affd45479c04c2f375fbedb1acd5eb92506ab"
   },
   "037": {
    "group": "grp_3d37215b-3953-40b2-b6c1-08e59e865404",
@@ -250,7 +250,7 @@
   },
   "063": {
    "group": "grp_32125994-a58d-4403-aaf8-20ee08dd6cb4",
-   "sha": "e669ffc4dda7a50b7a71cd305e6e2a5af9ca994f"
+   "sha": "6e957a9c37216deb9f65ed03c0ef43c967df6815"
   },
   "064": {
    "group": "grp_947c2a28-1034-4132-8e14-4fe360f3bc9f",
