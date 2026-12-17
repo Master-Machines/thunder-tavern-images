@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": 1796851471,
+ "updated": 1797473844,
  "max": 25,
  "atlas": {
   "file": "atlas/7.png",
@@ -124,7 +124,7 @@
   },
   {
    "id": "grp_f394b8e1-c177-41f7-91df-3fee9497ca2c",
-   "name": "Trust Me It's 5",
+   "name": "Tipsy Tunes",
    "cell": 14,
    "rect": [
     1636,
@@ -138,7 +138,7 @@
  "supporters": [
   {
    "id": "grp_be1e7df7-8c6f-45e7-99f6-65013ae94508",
-   "name": "CENOBITES DEN",
+   "name": "RAPTURE AFTER DARK",
    "cell": 3,
    "rect": [
     1228,
