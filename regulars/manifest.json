@@ -1,18 +1,18 @@
 {
  "version": 1,
- "updated": 1797617214,
+ "updated": 1797718411,
  "max": 25,
  "atlas": {
-  "file": "atlas/0.png",
-  "slot": 0,
-  "sha": "4d5daf87768126b8bf89fa0207c608cf2d51afad",
+  "file": "atlas/1.png",
+  "slot": 1,
+  "sha": "a56924de1fa8edbc427b55396cf1da10dad99488",
   "w": 2040,
   "h": 1224,
   "columns": 5,
   "cell": 408,
   "pad": 4
  },
- "count": 10,
+ "count": 9,
  "groups": [
   {
    "id": "grp_c1ca8ed0-2a1e-4a78-aecc-5bd704ffadd7",
@@ -121,18 +121,6 @@
     400
    ],
    "logo": "17baa4149f755c4ab7a059dfef0be0b0804cc709"
-  },
-  {
-   "id": "grp_f394b8e1-c177-41f7-91df-3fee9497ca2c",
-   "name": "Tipsy Tunes",
-   "cell": 14,
-   "rect": [
-    1636,
-    820,
-    400,
-    400
-   ],
-   "logo": "b80fe88de9a53667d227af60534ba726a6a7130a"
   }
  ],
  "supporters": [
