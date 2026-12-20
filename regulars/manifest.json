@@ -1,13 +1,13 @@
 {
  "version": 1,
- "updated": 1797718411,
+ "updated": 1797759390,
  "max": 25,
  "atlas": {
-  "file": "atlas/1.png",
-  "slot": 1,
-  "sha": "a56924de1fa8edbc427b55396cf1da10dad99488",
+  "file": "atlas/2.png",
+  "slot": 2,
+  "sha": "163a4253aaac634d7cb4060e38d327d7f6fe348d",
   "w": 2040,
-  "h": 1224,
+  "h": 1632,
   "columns": 5,
   "cell": 408,
   "pad": 4
@@ -195,6 +195,18 @@
     382
    ],
    "logo": "02af7ca71f9fc541395f4604b8a33fae73deadd0"
+  },
+  {
+   "id": "grp_9f80f540-a701-4e04-9823-49e126cedef6",
+   "name": "Casually Drinking",
+   "cell": 15,
+   "rect": [
+    4,
+    1228,
+    400,
+    400
+   ],
+   "logo": "ffe0270f3d5ad9bd63c65da8647ce1f20c1bf237"
   }
  ]
 }
