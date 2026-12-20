@@ -1,18 +1,18 @@
 {
  "version": 1,
- "updated": 1797759390,
+ "updated": 1797783978,
  "max": 25,
  "atlas": {
-  "file": "atlas/2.png",
-  "slot": 2,
-  "sha": "163a4253aaac634d7cb4060e38d327d7f6fe348d",
+  "file": "atlas/3.png",
+  "slot": 3,
+  "sha": "33e3728dec7d5011583853a242ee9ab3309e89ce",
   "w": 2040,
   "h": 1632,
   "columns": 5,
   "cell": 408,
   "pad": 4
  },
- "count": 9,
+ "count": 10,
  "groups": [
   {
    "id": "grp_c1ca8ed0-2a1e-4a78-aecc-5bd704ffadd7",
@@ -121,6 +121,18 @@
     400
    ],
    "logo": "17baa4149f755c4ab7a059dfef0be0b0804cc709"
+  },
+  {
+   "id": "grp_0362f3c5-3920-4b5b-a617-cf0728bb35b3",
+   "name": "The Night Shift",
+   "cell": 16,
+   "rect": [
+    412,
+    1256,
+    400,
+    344
+   ],
+   "logo": "a728f8a1273954d95a8c08c4f41ecca0ce5d5b58"
   }
  ],
  "supporters": [
