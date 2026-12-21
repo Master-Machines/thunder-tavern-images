@@ -1,9 +1,9 @@
 {
  "version": 1,
  "slots": 200,
- "updated": 1794605457,
+ "updated": 1797865881,
  "base_url": "https://master-machines.github.io/thunder-tavern-images/gallery/slots/",
- "count": 68,
+ "count": 69,
  "photos": [
   {
    "slot": 0,
@@ -411,6 +411,12 @@
    "slot": 69,
    "title": "Happy Halloween",
    "chooser": "Gspot Events",
+   "taker": ""
+  },
+  {
+   "slot": 70,
+   "title": "Christmas Fun 2026",
+   "chooser": "Canadian Dragon",
    "taker": ""
   }
  ],
