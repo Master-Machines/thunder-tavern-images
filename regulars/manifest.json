@@ -1,11 +1,11 @@
 {
  "version": 1,
- "updated": 1797783978,
+ "updated": 1798161346,
  "max": 25,
  "atlas": {
-  "file": "atlas/3.png",
-  "slot": 3,
-  "sha": "33e3728dec7d5011583853a242ee9ab3309e89ce",
+  "file": "atlas/4.png",
+  "slot": 4,
+  "sha": "e95cc6c6712b83bf5ebf5f28592eb574a30bcacf",
   "w": 2040,
   "h": 1632,
   "columns": 5,
@@ -207,6 +207,18 @@
     382
    ],
    "logo": "02af7ca71f9fc541395f4604b8a33fae73deadd0"
+  },
+  {
+   "id": "grp_bd80350d-92ea-49ab-a4aa-cd57c3ec3dec",
+   "name": "Drunken Dragon Guild",
+   "cell": 14,
+   "rect": [
+    1636,
+    820,
+    400,
+    400
+   ],
+   "logo": "66c345afaa4a38585cf5ac6895c295ce1be3dedc"
   },
   {
    "id": "grp_9f80f540-a701-4e04-9823-49e126cedef6",
