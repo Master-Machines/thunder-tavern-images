@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": 1798345640,
+ "updated": 1798385897,
  "slots": 200,
  "edge": 400,
  "logos": {
@@ -218,7 +218,7 @@
   },
   "055": {
    "group": "grp_646768a4-688b-4220-aa60-d43ac29a9d7c",
-   "sha": "210aac5a6146018ab0be43b1d8d8527bb53baf00"
+   "sha": "dd70a696239d7894e0f34f8be0fea4fda6a8cb0d"
   },
   "056": {
    "group": "grp_33a23eaf-1fbd-4f44-bb22-0db8838a2abd",
