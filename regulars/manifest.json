@@ -1,11 +1,11 @@
 {
  "version": 1,
- "updated": 1798495879,
+ "updated": 1798496161,
  "max": 25,
  "atlas": {
-  "file": "atlas/7.png",
-  "slot": 7,
-  "sha": "3ead89dd55b19a12e4e55aeeffcd79549a258bb3",
+  "file": "atlas/0.png",
+  "slot": 0,
+  "sha": "009fa333e583ffd0e790a41a1d70b32e88d249d0",
   "w": 2040,
   "h": 1632,
   "columns": 5,
@@ -243,6 +243,18 @@
     115
    ],
    "logo": "cf9c0068c6b3bea38e1d198afdf6c3cb4f509335"
+  },
+  {
+   "id": "grp_4f838f08-2a6f-4714-9bde-8a2c289f2243",
+   "name": "Rhythmic Echoes",
+   "cell": 19,
+   "rect": [
+    1653,
+    1239,
+    366,
+    377
+   ],
+   "logo": "24c331cab186c5dd86ddbc8e71c97e42848a4bca"
   }
  ]
 }
