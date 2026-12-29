@@ -1,9 +1,9 @@
 {
  "version": 1,
  "slots": 200,
- "updated": 1797865881,
+ "updated": 1798503807,
  "base_url": "https://master-machines.github.io/thunder-tavern-images/gallery/slots/",
- "count": 69,
+ "count": 70,
  "photos": [
   {
    "slot": 0,
@@ -418,6 +418,12 @@
    "title": "Christmas Fun 2026",
    "chooser": "Canadian Dragon",
    "taker": ""
+  },
+  {
+   "slot": 71,
+   "title": "Dec 27th, 2026",
+   "chooser": "Nut",
+   "taker": "Agnar_"
   }
  ],
  "hidden": []
