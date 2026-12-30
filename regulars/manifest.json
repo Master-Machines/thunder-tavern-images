@@ -1,13 +1,13 @@
 {
  "version": 1,
- "updated": 1798613269,
+ "updated": 1798616873,
  "max": 25,
  "atlas": {
-  "file": "atlas/1.png",
-  "slot": 1,
-  "sha": "ead7ffed044692d2309d87014cad54a36d108f6e",
+  "file": "atlas/2.png",
+  "slot": 2,
+  "sha": "6f767f184848178b8848642fa6ea3729cf190626",
   "w": 2040,
-  "h": 1632,
+  "h": 2040,
   "columns": 5,
   "cell": 408,
   "pad": 4
@@ -267,6 +267,18 @@
     377
    ],
    "logo": "24c331cab186c5dd86ddbc8e71c97e42848a4bca"
+  },
+  {
+   "id": "grp_bea1fd51-0b27-4c28-93d0-bf51213ee443",
+   "name": "The Wolfs Howl",
+   "cell": 20,
+   "rect": [
+    140,
+    1772,
+    128,
+    128
+   ],
+   "logo": "679fe920fd8547dc7b41390adb1be90a78327b9d"
   }
  ]
 }
