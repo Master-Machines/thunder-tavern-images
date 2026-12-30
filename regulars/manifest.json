@@ -1,11 +1,11 @@
 {
  "version": 1,
- "updated": 1798496161,
+ "updated": 1798613269,
  "max": 25,
  "atlas": {
-  "file": "atlas/0.png",
-  "slot": 0,
-  "sha": "009fa333e583ffd0e790a41a1d70b32e88d249d0",
+  "file": "atlas/1.png",
+  "slot": 1,
+  "sha": "ead7ffed044692d2309d87014cad54a36d108f6e",
   "w": 2040,
   "h": 1632,
   "columns": 5,
@@ -243,6 +243,18 @@
     115
    ],
    "logo": "cf9c0068c6b3bea38e1d198afdf6c3cb4f509335"
+  },
+  {
+   "id": "grp_0322f891-b259-4864-a646-45651d6c4630",
+   "name": "Fur-real 18PLUS",
+   "cell": 18,
+   "rect": [
+    1247,
+    1231,
+    361,
+    394
+   ],
+   "logo": "a906d03a76c12aa0c449523d5aad239a8354c7ec"
   },
   {
    "id": "grp_4f838f08-2a6f-4714-9bde-8a2c289f2243",
