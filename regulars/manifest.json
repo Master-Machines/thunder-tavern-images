@@ -1,18 +1,18 @@
 {
  "version": 1,
- "updated": 1798616873,
- "max": 25,
+ "updated": 1798700523,
+ "max": 36,
  "atlas": {
-  "file": "atlas/2.png",
-  "slot": 2,
-  "sha": "6f767f184848178b8848642fa6ea3729cf190626",
+  "file": "atlas/3.png",
+  "slot": 3,
+  "sha": "ea7bb48adef3db1c8bbca0202ce24805f5413b71",
   "w": 2040,
   "h": 2040,
   "columns": 5,
   "cell": 408,
   "pad": 4
  },
- "count": 10,
+ "count": 11,
  "groups": [
   {
    "id": "grp_c1ca8ed0-2a1e-4a78-aecc-5bd704ffadd7",
@@ -133,6 +133,18 @@
     344
    ],
    "logo": "a728f8a1273954d95a8c08c4f41ecca0ce5d5b58"
+  },
+  {
+   "id": "grp_5da4c439-08f5-4947-86f4-cd8dbe4ec5b2",
+   "name": "Card Game Connoisseurs",
+   "cell": 21,
+   "rect": [
+    413,
+    1636,
+    398,
+    400
+   ],
+   "logo": "70f93855e0d44a1bba20a0a4a865fe41c003fa35"
   }
  ],
  "supporters": [
