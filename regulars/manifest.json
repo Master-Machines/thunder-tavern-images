@@ -1,11 +1,11 @@
 {
  "version": 1,
- "updated": 1798832789,
+ "updated": 1798853723,
  "max": 36,
  "atlas": {
-  "file": "atlas/4.png",
-  "slot": 4,
-  "sha": "9f84c402b792ab670a0fccef5272fb77c1cf8b7f",
+  "file": "atlas/5.png",
+  "slot": 5,
+  "sha": "e19bc6167da8c2cd5514bd2bd3e0ce1bec4c9cec",
   "w": 2040,
   "h": 2040,
   "columns": 5,
@@ -44,11 +44,11 @@
    "cell": 2,
    "rect": [
     820,
-    4,
-    399,
-    400
+    5,
+    400,
+    398
    ],
-   "logo": "b87b71481c10d43de45b316ee6b1d9093170c636"
+   "logo": "02ac0bd38036cee8d57caecf78bec56f1c4bef28"
   },
   {
    "id": "grp_d8646ecd-9c0e-4630-9d94-9848758b66e2",
